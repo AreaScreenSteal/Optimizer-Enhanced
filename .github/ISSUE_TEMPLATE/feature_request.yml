@@ -1,0 +1,29 @@
+name: Feature request
+description: Suggest a tweak, profile or workflow change
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What still needs manual work?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Proposed tweak / behaviour
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options: [Tweak, Profile, Undo/restore, Telemetry, Maintenance, CLI, UI]
+    validations:
+      required: true
+  - type: textarea
+    id: capture
+    attributes:
+      label: Can the previous value be captured for an undo point?
+      description: If not, the tweak will be rejected.
