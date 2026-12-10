@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: General help / profile sharing
+    url: https://github.com/OWNER/Optimizer-Enhanced/discussions
+    about: Profile advice, "what does this tweak do", undo questions.
+  - name: Upstream Optimizer
+    url: https://github.com/hellzerg/optimizer/issues
+    about: Issues that reproduce on vanilla 16.7.
