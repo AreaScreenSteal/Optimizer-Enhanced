@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="580" viewBox="0 0 960 580" font-family="Segoe UI, Inter, Arial, sans-serif">
+  <rect width="960" height="580" rx="12" fill="#0a1210"/>
+  <rect x="0.5" y="0.5" width="959" height="579" rx="12" fill="none" stroke="#1f3229"/>
+  <rect width="960" height="42" rx="12" fill="#0f1a16"/>
+  <rect y="30" width="960" height="12" fill="#0f1a16"/>
+  <circle cx="22" cy="21" r="6" fill="#ff5f57"/><circle cx="44" cy="21" r="6" fill="#febc2e"/><circle cx="66" cy="21" r="6" fill="#28c840"/>
+  <text x="96" y="27" fill="#7c9b8c" font-size="13">Telemetry diff — 14 endpoints</text>
+  <rect x="24" y="66" width="912" height="490" rx="10" fill="#0e1815"/>
+  <text x="48" y="102" fill="#e6fff2" font-size="19" font-weight="700">What talks to Microsoft</text>
+  <text x="48" y="124" fill="#6b8b7c" font-size="12">Hosts are read from your own config and live connections, then mapped to the tweak that silences them. Nothing is blocked blindly.</text>
+  <rect x="48" y="146" width="864" height="58" rx="9" fill="#3b1d1d" stroke="#5c2b2b"/>
+  <text x="68" y="170" fill="#fca5a5" font-size="12" font-weight="600">vortex.data.microsoft.com</text>
+  <text x="68" y="188" fill="#c98f8f" font-size="11">connected now · DiagTrack · silenced by “Telemetry: Security” — 3 other apps keep using it</text>
+  <rect x="680" y="160" width="210" height="28" rx="7" fill="#14231d" stroke="#26402f"/>
+  <text x="700" y="179" fill="#a7c4b5" font-size="11">Show affected apps</text>
+  <rect x="48" y="212" width="864" height="58" rx="9" fill="#101c17" stroke="#1f3229"/>
+  <text x="68" y="236" fill="#dcf5e8" font-size="12" font-weight="600">settings-win.data.microsoft.com</text>
+  <text x="68" y="254" fill="#6b8b7c" font-size="11">last 24 h · Windows Update · silenced by “Telemetry: Off” — no side effects reported</text>
+  <rect x="680" y="226" width="210" height="28" rx="7" fill="#14231d" stroke="#26402f"/>
+  <text x="700" y="245" fill="#a7c4b5" font-size="11">Show affected apps</text>
+  <rect x="48" y="278" width="864" height="58" rx="9" fill="#1a1710" stroke="#3d3320"/>
+  <text x="68" y="302" fill="#fde68a" font-size="12" font-weight="600">watson.telemetry.microsoft.com</text>
+  <text x="68" y="320" fill="#8a7a52" font-size="11">crash reports · keep if you debug · “Telemetry: Off” disables app crash forwarding</text>
+  <rect x="680" y="292" width="210" height="28" rx="7" fill="#14231d" stroke="#26402f"/>
+  <text x="700" y="311" fill="#a7c4b5" font-size="11">Keep enabled</text>
+  <rect x="48" y="350" width="424" height="132" rx="9" fill="#0a1210" stroke="#1f3229"/>
+  <text x="66" y="374" fill="#527062" font-size="10" font-weight="700" letter-spacing="1.2">TELEMETRY LEVELS</text>
+  <text x="66" y="398" fill="#a7c4b5" font-size="11.5">Security · Off · Full</text>
+  <text x="66" y="420" fill="#6b8b7c" font-size="11">Security keeps Defender signals, drops usage</text>
+  <text x="66" y="442" fill="#6b8b7c" font-size="11">Off is the strictest; Store logins still work</text>
+  <text x="66" y="466" fill="#4ade80" font-size="11">Change is a single service flag, reversible</text>
+  <rect x="488" y="350" width="424" height="132" rx="9" fill="#0a1210" stroke="#1f3229"/>
+  <text x="506" y="374" fill="#527062" font-size="10" font-weight="700" letter-spacing="1.2">CONNECTION SAMPLE</text>
+  <g font-family="Consolas, monospace" font-size="10.5" fill="#6b8b7c">
+    <text x="506" y="398">12:31 vortex.data…:443 ESTABLISHED</text>
+    <text x="506" y="418">12:33 settings-win…:443 CLOSE_WAIT</text>
+    <text x="506" y="438">12:35 watson…:443 ESTABLISHED</text>
+    <text x="506" y="458" fill="#4ade80">sampled 3× — local only, no upload</text>
+  </g>
+  <rect x="48" y="500" width="180" height="30" rx="7" fill="#166534"/>
+  <text x="76" y="520" fill="#dcfce7" font-size="12" font-weight="600">Apply level</text>
+  <rect x="240" y="500" width="180" height="30" rx="7" fill="#14231d" stroke="#26402f"/>
+  <text x="262" y="520" fill="#a7c4b5" font-size="12">Rescan</text>
+  <text x="700" y="520" fill="#527062" font-size="11">14 endpoints · 3 silenced · 1 kept</text>
+</svg>
