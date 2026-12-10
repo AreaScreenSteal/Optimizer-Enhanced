@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="580" viewBox="0 0 960 580" font-family="Segoe UI, Inter, Arial, sans-serif">
+  <rect width="960" height="580" rx="12" fill="#0a1210"/>
+  <rect x="0.5" y="0.5" width="959" height="579" rx="12" fill="none" stroke="#1f3229"/>
+  <rect width="960" height="42" rx="12" fill="#0f1a16"/>
+  <rect y="30" width="960" height="12" fill="#0f1a16"/>
+  <circle cx="22" cy="21" r="6" fill="#ff5f57"/><circle cx="44" cy="21" r="6" fill="#febc2e"/><circle cx="66" cy="21" r="6" fill="#28c840"/>
+  <text x="96" y="27" fill="#7c9b8c" font-size="13">Undo points — 6 stored · 1 exportable</text>
+  <rect x="24" y="66" width="912" height="490" rx="10" fill="#0e1815"/>
+  <text x="48" y="102" fill="#e6fff2" font-size="19" font-weight="700">Undo points</text>
+  <text x="48" y="124" fill="#6b8b7c" font-size="12">A registry snapshot is written before any profile apply. Restores are diffed, keyed by hive and path, and never touch keys you created since.</text>
+  <g font-size="12">
+    <rect x="48" y="146" width="864" height="66" rx="9" fill="#14231d" stroke="#26402f"/>
+    <circle cx="72" cy="179" r="6" fill="#4ade80"/>
+    <text x="90" y="172" fill="#e6fff2" font-size="13" font-weight="600">Auto — before “Gaming”</text>
+    <text x="90" y="192" fill="#6b8b7c" font-size="11">14 keys · 12-11 12:38 · protected from rotation</text>
+    <rect x="788" y="161" width="104" height="28" rx="7" fill="#166534"/>
+    <text x="812" y="180" fill="#dcfce7" font-size="11.5">Restore</text>
+    <rect x="48" y="220" width="864" height="66" rx="9" fill="#101c17" stroke="#1f3229"/>
+    <circle cx="72" cy="253" r="6" fill="#22c55e"/>
+    <text x="90" y="246" fill="#dcf5e8" font-size="13" font-weight="600">Manual — “before debloat”</text>
+    <text x="90" y="266" fill="#6b8b7c" font-size="11">211 keys · 12-09 19:02 · named by you</text>
+    <rect x="788" y="235" width="104" height="28" rx="7" fill="#14231d" stroke="#26402f"/>
+    <text x="812" y="254" fill="#a7c4b5" font-size="11.5">Restore</text>
+    <rect x="48" y="294" width="864" height="66" rx="9" fill="#101c17" stroke="#1f3229"/>
+    <circle cx="72" cy="327" r="6" fill="#3f7a5c"/>
+    <text x="90" y="320" fill="#dcf5e8" font-size="13" font-weight="600">Auto — before “Privacy”</text>
+    <text x="90" y="340" fill="#6b8b7c" font-size="11">38 keys · 12-04 10:14 · expires in 4 days</text>
+    <rect x="788" y="309" width="104" height="28" rx="7" fill="#14231d" stroke="#26402f"/>
+    <text x="812" y="328" fill="#a7c4b5" font-size="11.5">Restore</text>
+  </g>
+  <rect x="48" y="376" width="864" height="126" rx="9" fill="#0a1210" stroke="#1f3229"/>
+  <text x="66" y="400" fill="#527062" font-size="10" font-weight="700" letter-spacing="1.2">RESTORE PREVIEW — auto 12:38</text>
+  <g font-family="Consolas, monospace" font-size="11">
+    <text x="66" y="424" fill="#4ade80">~ HKCU\Software\Microsoft\GameBar\AutoGameModeEnabled 1 → 0</text>
+    <text x="66" y="444" fill="#4ade80">~ HKLM\SYSTEM\…\GraphicsDrivers\HwSchMode 2 → 1</text>
+    <text x="66" y="464" fill="#fde68a">! 2 keys changed since 12:38 — kept, will not be overwritten</text>
+    <text x="66" y="484" fill="#6b8b7c">→ 14 keys total · requires sign-out for 2 · export as .reg available</text>
+  </g>
+  <rect x="48" y="514" width="150" height="28" rx="7" fill="#166534"/>
+  <text x="76" y="533" fill="#dcfce7" font-size="11.5" font-weight="600">Restore now</text>
+  <rect x="210" y="514" width="150" height="28" rx="7" fill="#14231d" stroke="#26402f"/>
+  <text x="232" y="533" fill="#a7c4b5" font-size="11.5">Export .reg</text>
+  <text x="700" y="533" fill="#527062" font-size="11">Storage: 180 KB total</text>
+</svg>
