@@ -1,0 +1,31 @@
+name: Telemetry map wrong
+description: An endpoint is misattributed, missing, or the side effect note is wrong
+title: "[Telemetry] "
+labels: ["telemetry"]
+body:
+  - type: input
+    id: host
+    attributes:
+      label: Hostname
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Problem
+      options: [Wrong tweak attributed, Endpoint missing, Side effect missing, Endpoint gone after tweak, Other]
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Which process connects, what behaviour changes when it is silenced.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version
+    validations:
+      required: true
