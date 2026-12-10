@@ -1,0 +1,40 @@
+name: Tweak broke something
+description: A setting from a profile or single tweak misbehaves
+title: "[Tweak] "
+labels: ["bug", "undo"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Attach the restore diff, not screenshots of menus: Undo points → latest → Export .reg info.
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      placeholder: 17.0.1
+    validations:
+      required: true
+  - type: input
+    id: tweak
+    attributes:
+      label: Tweak or profile applied
+    validations:
+      required: true
+  - type: input
+    id: build
+    attributes:
+      label: Windows build (winver)
+    validations:
+      required: true
+  - type: textarea
+    id: symptom
+    attributes:
+      label: What broke
+      description: App, dialog or service that stopped working.
+    validations:
+      required: true
+  - type: dropdown
+    id: undo
+    attributes:
+      label: Did restore fix it?
+      options: ["Yes", "Partly", "No", "Not tried yet"]
